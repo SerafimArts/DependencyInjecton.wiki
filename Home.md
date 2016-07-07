@@ -77,7 +77,7 @@ app.bind(Class, Class);
 При каждом резолве (make) вызывается функция с аргументом `app` (ссылка на контейнер).
 
 ```js
-app.factory('some', (app) => new Map);
+app.factory('some', app => new Map);
 
 // ...
 
