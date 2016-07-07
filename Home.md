@@ -23,7 +23,7 @@ app.set('some', 23);
 ```
 
 > app.make('some'); // 23
-> app.make('some'); // 23
+app.make('some'); // 23
 
 #### Установка функции (класса)
 
@@ -36,7 +36,7 @@ app.singleton('some', Class);
 ```
 
 > app.make('some', Class); // Object#1
-> app.make('some', Class); // Object#1
+app.make('some', Class); // Object#1
 
 ```js
 app.singleton(Class); 
@@ -75,7 +75,7 @@ app.factory('some', (app) => new Map);
 ```
 
 > app.make('some'); // Map#1
-> app.make('some'); // Map#2
+app.make('some'); // Map#2
 
 #### Вызов функций (методов)
 
@@ -88,7 +88,7 @@ app.call(object, 'method');
 ```
 
 > app.make('some'); // method result
-> app.make('some'); // method result
+app.make('some'); // method result
 
 ## Резолв
 
