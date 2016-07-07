@@ -93,10 +93,12 @@ app.make('some'); // Map#2
 
 ```js
 app.call(object, 'method');
-```
 
-> app.make('some'); // method result
+// ...
+
 app.make('some'); // method result
+app.make('some'); // method result
+```
 
 ## Резолв
 
