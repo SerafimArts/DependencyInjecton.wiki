@@ -20,10 +20,12 @@
 
 ```js
 app.set('some', 23);
-```
 
-> app.make('some'); // 23
+// ...
+
 app.make('some'); // 23
+app.make('some'); // 23
+```
 
 #### Установка функции (класса)
 
@@ -33,10 +35,12 @@ app.make('some'); // 23
 
 ```js
 app.singleton('some', Class);
-```
 
-> app.make('some', Class); // Object#1
+// ...
+
 app.make('some', Class); // Object#1
+app.make('some', Class); // Object#1
+```
 
 ```js
 app.singleton(Class); 
@@ -53,10 +57,12 @@ app.singleton(Class, Class);
 
 ```js
 app.bind('some', Class);
-```
 
-> app.make('some', Class); // Object#1
-> app.make('some', Class); // Object#2
+//...
+
+app.make('some', Class); // Object#1
+app.make('some', Class); // Object#2
+```
 
 ```js
 app.bind(Class);
@@ -72,10 +78,12 @@ app.bind(Class, Class);
 
 ```js
 app.factory('some', (app) => new Map);
-```
 
-> app.make('some'); // Map#1
+// ...
+
+app.make('some'); // Map#1
 app.make('some'); // Map#2
+```
 
 #### Вызов функций (методов)
 
